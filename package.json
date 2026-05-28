@@ -1,0 +1,6 @@
+{
+  "name": "phosgric-secure-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Phosgric secure backend MVP with static index.html and Vercel API functions."
+}
